@@ -3,7 +3,7 @@
 
 package:
   name: r-shinyloadtest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a52084ca44c3dfe3dae46e354cd58e8a255ffff837ece67267ae534da25e88d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
